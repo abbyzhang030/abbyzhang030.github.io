@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abby Zhang | Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- Header Intro -->
+    <header class="intro">
+        <h1>Abby Zhang</h1>
+        <p>Software Engineer | Systems Builder | Human Investigator</p>
+    </header>
+
+    <!-- About Me -->
+    <section class="sky">
+        <h2 class="title">☁️ About Me</h2>
+        <div class="cloud-container">
+            <div class="cloud" onclick="flipCard(this)">
+                <div class="front"><strong>Elevator Pitch</strong></div>
+                <div class="back">
+                    Hi, I’m a systems-builder engineer
+                    <i>I focus on turning complex ideas into clean,
+                        scalable products that actually work in production. My long-term goal is to build technology
+                        that
+                        connects people in meaningful ways.</i>
+                </div>
+            </div>
+            <div class="cloud" onclick="flipCard(this)">
+                <div class="front"><strong>Proudest Achievement</strong></div>
+                <div class="back">
+                    Leading the system side of a plant disease classification project.
+                    <i>It was technically complex, spanning model optimization, APIs, and deployment, but we pushed
+                        beyond expectations
+                        and delivered a faster, production-ready system.</i>
+
+                </div>
+            </div>
+            <div class="cloud" onclick="flipCard(this)">
+                <div class="front"><strong>What Makes Me a Superstar</strong></div>
+                <div class="back">
+                    Systems-minded & Execution-oriented. <i> I stay unblocked when things get complex, and I enjoy
+                        collaborating to turn unclear problems into real, working products.</i>
+                </div>
+            </div>
+            <div class="cloud" onclick="flipCard(this)">
+                <div class="front"><strong>Fun Fact</strong></div>
+                <div class="back">
+                    I love reverse-engineering how things work. I enjoy observing systems — whether technical or
+                    human — and figuring out patterns behind the scenes.
+                </div>
+            </div>
+        </div>
+        <p style="text-align: center; margin-top: 5rem; font-size: 0.9rem;">
+            🎥 <a href="https://superstars.co/abbyzhang" target="_blank">Video Resume</a>
+        </p>
+    </section>
+
+    <section class="matrix">
+        <h2 class="title">🧠 Life Matrix</h2>
+        <div class="matrix-grid">
+            <div class="quadrant">
+                <h3>🧑‍💻 Software</h3>
+                <p><strong>JavaScript, React, Next.js, TypeScript, HTML, CSS, Git/GitHub, Java</strong></p>
+                <p>Developed full-stack systems using Next.js, TypeScript, REST APIs, and headless WordPress CMS with
+                    mock + live data modes.</p>
+                <p>Built a multiplayer tower defense game in Java with socket programming, multithreading, real-time
+                    authentication and UI integration.</p>
+                <p>Debugged styled-jsx and server component conflicts in Next.js 13+, implemented Spotify widgets and
+                    responsive CSS modules.</p>
+            </div>
+            <div class="quadrant">
+                <h3>🤖 AI & MLOps</h3>
+                <p><strong>Python, Transformers, Deep Learning, FastAPI, Flask, MLFlow, Ray, Docker, Triton</strong></p>
+                <p>Served and optimized ML models using FastAPI + Flask, Triton inference server, and ONNX quantization.
+                </p>
+                <p>Built LoRA-tuned BERT model achieving 93% accuracy under 1M parameters. Led MLOps for CI/CD, canary
+                    testing, and MLFlow pipelines.</p>
+                <p>Worked with tools like Docker, Prometheus, Ray, and Label Studio for full-stack ML deployment and
+                    monitoring.</p>
+            </div>
+            <div class="quadrant">
+                <h3>📡 Hardware</h3>
+                <!-- <p><strong>TCP/IP, Digital Signal Processing, Network Layer Design, VHDL</strong></p> -->
+                <p>BS in Telecommunications Engineering — mastered TCP/IP, DSP, VHDL, Wireshark, and circuit-level
+                    debugging using Cadence.</p>
+                <p>Designed embedded systems with Arduino (smart car tracking/color display) and implemented FSM-based
+                    competitive games on DE10-Lite FPGA boards.</p>
+                <p>Built DNS resolver in C using raw sockets and TCP/UDP; verified traffic via Wireshark in Linux OS
+                    environment.</p>
+            </div>
+            <div class="quadrant">
+                <h3>🎭 Arts & Humanities</h3>
+                <!-- <p><strong>Intercultural communication, team leadership</strong></p> -->
+                <p>Organized and hosted large-scale academic sharing sessions with 200+ attendees per event, featuring
+                    global alumni.</p>
+                <p>Encouraged storytelling in technical environments — using narratives to explain system design,
+                    debugging logic, and user-centered product thinking.</p>
+                <p>Communicates across disciplines — from engineering to education — fostering empathy and innovation in
+                    tech design.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <p>📍 NY | 📧 <a href="mailto:abby.zhang030@gmail.com">Email</a></p>
+        <p>
+            🔗 <a href="https://linkedin.com/in/j-abby-zhang" target="_blank">LinkedIn</a> |
+            💻 <a href="https://github.com/abbyzhang030" target="_blank">GitHub</a> |
+            📄 <a href="Resume_software.pdf" target="_blank">Resume</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
